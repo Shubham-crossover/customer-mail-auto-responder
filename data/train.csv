@@ -1,0 +1,6 @@
+email_id,subject,body,label
+1,Invoice question,I was charged twice for my subscription this month,Billing
+2,Can't login,I forgot my password and cannot access my account,Account
+3,Refund request,I want to return my purchase and get a refund,Refund
+4,App crashing,The app crashes when I upload a file,Technical
+5,General,How do I update my profile picture?,Other
